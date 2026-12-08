@@ -6,7 +6,7 @@ body:
   - type: textarea
     attributes:
       label: Result
-      description: Boot, network, and SSH observations. No secrets or host addresses.
+      description: Boot, network, and SSH observations. For UI, name the packages that ran; recorded Phosh/Phoc results are upstream software, not Omnipha deck (shell), keel (compositor) or rudder (keyboard). No secrets or host addresses.
     validations:
       required: true
   - type: input

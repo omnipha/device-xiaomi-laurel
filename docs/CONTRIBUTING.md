@@ -14,6 +14,7 @@ The overarching rule:
 - Image definition & flash plan:
   [`omnipha/images/devices/xiaomi-laurel/image.yaml`](https://github.com/omnipha/images/blob/main/devices/xiaomi-laurel/image.yaml)
 - Kernel: [`omnipha/linux-sm61x5`](https://github.com/omnipha/linux-sm61x5), branch `omnipha`
+- UI source (target, not yet tested on this device): [deck](https://github.com/omnipha/deck) (shell, Phosh fork), [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc fork), [rudder](https://github.com/omnipha/rudder) (on-screen keyboard, Stevia fork). Name the packages that actually ran in a UI report; a Phosh/Phoc observation is not a deck/keel result.
 - Issues & per-unit evidence: **this repo**.
 
 ## Filing an issue

@@ -47,6 +47,12 @@ What we have actually proven, and how we know:
   `gpu-initialized: 1`.
 - **ui** — `status: partial`. Weston is OK; Phosh boots without a lockscreen.
   Lockscreen / Phosh touch behaviour is not yet exercised.
+  This was upstream Weston/Phosh as installed on the test image. It is not a
+  result for Omnipha's own UI sources, which have not run on this device:
+  [deck](https://github.com/omnipha/deck) (shell, Phosh fork),
+  [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc fork),
+  [rudder](https://github.com/omnipha/rudder) (on-screen keyboard, Stevia fork).
+  They are the target; report a future UI test against the packages that ran.
 - **modem** — `status: partial`. MPSS remoteproc starts; no call / data test yet.
   Tracked in [issue #8](https://github.com/omnipha/device-xiaomi-laurel/issues/8).
 - **cameras** — `status: untested`. Camera bring-up is open, but the
@@ -123,6 +129,7 @@ upstream and OEM documentation. Do not ask others to flash from a draft.
 | Status flip, package variant, kernel patch pinned here | [`omnipha/ports`](https://github.com/omnipha/ports) (`devices/xiaomi-laurel/`) |
 | Shared kernel work, WiFi remoteproc patch, etc. | [`omnipha/linux-sm61x5`](https://github.com/omnipha/linux-sm61x5) branch `omnipha` |
 | Image / build definition, flash plan | [`omnipha/images`](https://github.com/omnipha/images) (`devices/xiaomi-laurel/image.yaml`) |
+| Shell / compositor / keyboard source | [deck](https://github.com/omnipha/deck), [keel](https://github.com/omnipha/keel), [rudder](https://github.com/omnipha/rudder) — target forks of Phosh, Phoc and Stevia, not tested on this device |
 | Per-unit flashing log, test result, new observation | **Here** (issue with evidence), plus a cross-link back from the `ports` / `linux-sm61x5` / `images` PR. |
 
 When you open a PR in any of those other repos, link the matching issue in
