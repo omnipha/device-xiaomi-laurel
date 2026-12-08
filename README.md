@@ -23,6 +23,10 @@ blobs, or secrets.
 > something different, file an issue with the evidence attached — see
 > [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md).
 
+## Mobile interface
+
+The target sources are [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (Wayland compositor) and [rudder](https://github.com/omnipha/rudder) (on-screen keyboard). Statements about Phosh or Phoc elsewhere in this repository describe software that was tested; they do not mean these Omnipha forks are packaged or installed.
+
 ## Measured hardware status
 
 Source of truth for the status table above is
