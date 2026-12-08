@@ -17,6 +17,14 @@ The overarching rule:
 - UI source (target, not yet tested on this device): [deck](https://github.com/omnipha/deck) (shell, Phosh fork), [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc fork), [rudder](https://github.com/omnipha/rudder) (on-screen keyboard, Stevia fork). Name the packages that actually ran in a UI report; a Phosh/Phoc observation is not a deck/keel result.
 - Issues & per-unit evidence: **this repo**.
 
+## Target userspace
+
+Since 2026-12-08 Debian is the target userspace. APKBUILD, Alpine and
+postmarketOS are the old packaging path. Do not present existing recipes as
+finished Debian packages, or relabel an earlier measurement as Debian. Report
+the actual image and userspace tested; this switch does not change device
+status or release.
+
 ## Filing an issue
 
 For an open bring-up item (untested cameras, audio, etc.) the issue
@@ -33,6 +41,7 @@ For a *new* observation (e.g. "wifi stops after suspend on my unit"):
    - **exact commands run** and a paste of the output. Don't paraphrase.
    - **`dmesg` snippet** for kernel events (use `dmesg -T` and trim).
    - **kernel commit / tag** you were on (`linux-sm61x5` `omnipha` branch).
+   - **image and userspace** actually tested, including versions.
 3. Do **not** add credentials, MAC addresses, IMEI, serial numbers, or
    APKs/firmware blobs. Redact everything that is unique to your unit.
 
